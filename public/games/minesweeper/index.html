@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mine Field</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hud">
+        <div class="hud-left">
+          <span class="game-name">Mine Field</span>
+          <div class="diff-tabs" role="group" aria-label="Difficulty">
+            <button type="button" class="tab-btn active" data-size="9" data-mines="10">9×9</button>
+            <button type="button" class="tab-btn" data-size="12" data-mines="22">12×12</button>
+            <button type="button" class="tab-btn" data-size="15" data-mines="36">15×15</button>
+          </div>
+        </div>
+        <div class="hud-right">
+          <div class="stat">
+            <span class="stat-label">Mines</span>
+            <strong id="mines-left" class="stat-value">10</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Time</span>
+            <strong id="timer" class="stat-value">0:00</strong>
+          </div>
+          <button id="mode-btn" class="icon-btn" type="button">Reveal Mode</button>
+          <button id="reset-btn" class="icon-btn" type="button">Reset</button>
+        </div>
+      </header>
+
+      <section class="board-area">
+        <div id="grid" class="grid" aria-label="Minesweeper grid"></div>
+
+        <div id="status-banner" class="banner hidden">
+          <span id="status-text"></span>
+          <button id="again-btn" class="primary-btn" type="button">Play Again</button>
+        </div>
+      </section>
+    </main>
+    <script src="./game.js"></script>
+  </body>
+</html>

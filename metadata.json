@@ -1,0 +1,6 @@
+{
+  "name": "Playbox",
+  "description": "A clean catalog of self-contained HTML, CSS, and JavaScript games stored as iframes in a JSON registry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

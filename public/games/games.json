@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "snake-grid",
+      "title": "Grid Viper",
+      "category": "Arcade",
+      "players": "1 Player",
+      "description": "Navigate the grid, collect red cubes, and avoid walls or your own growing tail.",
+      "controls": "Arrow keys or WASD to steer · Space to pause",
+      "thumbnail": "/src/assets/images/game_cover_snake_1795955365293.jpg",
+      "files": {
+        "html": "/games/snake-grid/index.html",
+        "css": "/games/snake-grid/style.css",
+        "js": "/games/snake-grid/game.js"
+      },
+      "iframe": {
+        "src": "/games/snake-grid/index.html",
+        "title": "Grid Viper HTML5 Game",
+        "aspectRatio": "4:3",
+        "sandbox": "allow-scripts allow-same-origin",
+        "allow": "fullscreen",
+        "html": "<iframe src=\"/games/snake-grid/index.html\" title=\"Grid Viper HTML5 Game\" loading=\"lazy\" sandbox=\"allow-scripts allow-same-origin\" allow=\"fullscreen\"></iframe>"
+      }
+    },
+    {
+      "id": "brick-breaker",
+      "title": "Prism Breaker",
+      "category": "Arcade",
+      "players": "1 Player",
+      "description": "Deflect the energy sphere to clear layered brick formations across progressive rounds.",
+      "controls": "Mouse, touch drag, or Left/Right arrow keys",
+      "thumbnail": "/src/assets/images/game_cover_breaker_1795955366297.jpg",
+      "files": {
+        "html": "/games/brick-breaker/index.html",
+        "css": "/games/brick-breaker/style.css",
+        "js": "/games/brick-breaker/game.js"
+      },
+      "iframe": {
+        "src": "/games/brick-breaker/index.html",
+        "title": "Prism Breaker HTML5 Game",
+        "aspectRatio": "4:3",
+        "sandbox": "allow-scripts allow-same-origin",
+        "allow": "fullscreen",
+        "html": "<iframe src=\"/games/brick-breaker/index.html\" title=\"Prism Breaker HTML5 Game\" loading=\"lazy\" sandbox=\"allow-scripts allow-same-origin\" allow=\"fullscreen\"></iframe>"
+      }
+    },
+    {
+      "id": "memory-match",
+      "title": "Pair Atlas",
+      "category": "Puzzle",
+      "players": "1 Player",
+      "description": "Flip geometric tiles and match every pair in as few moves as possible.",
+      "controls": "Click or tap cards to flip · Switch 4×4, 5×4, or 6×4 grids",
+      "thumbnail": "/src/assets/images/game_cover_memory_1795955366668.jpg",
+      "files": {
+        "html": "/games/memory-match/index.html",
+        "css": "/games/memory-match/style.css",
+        "js": "/games/memory-match/game.js"
+      },
+      "iframe": {
+        "src": "/games/memory-match/index.html",
+        "title": "Pair Atlas HTML5 Game",
+        "aspectRatio": "4:3",
+        "sandbox": "allow-scripts allow-same-origin",
+        "allow": "fullscreen",
+        "html": "<iframe src=\"/games/memory-match/index.html\" title=\"Pair Atlas HTML5 Game\" loading=\"lazy\" sandbox=\"allow-scripts allow-same-origin\" allow=\"fullscreen\"></iframe>"
+      }
+    },
+    {
+      "id": "2048-slide",
+      "title": "Tile 2048",
+      "category": "Puzzle",
+      "players": "1 Player",
+      "description": "Slide numbered tiles across a 4×4 board and merge matching powers of two.",
+      "controls": "Arrow keys, WASD, or swipe gestures · Undo supported",
+      "thumbnail": "/src/assets/images/game_cover_2048_1795955366529.jpg",
+      "files": {
+        "html": "/games/2048-slide/index.html",
+        "css": "/games/2048-slide/style.css",
+        "js": "/games/2048-slide/game.js"
+      },
+      "iframe": {
+        "src": "/games/2048-slide/index.html",
+        "title": "Tile 2048 HTML5 Game",
+        "aspectRatio": "4:3",
+        "sandbox": "allow-scripts allow-same-origin",
+        "allow": "fullscreen",
+        "html": "<iframe src=\"/games/2048-slide/index.html\" title=\"Tile 2048 HTML5 Game\" loading=\"lazy\" sandbox=\"allow-scripts allow-same-origin\" allow=\"fullscreen\"></iframe>"
+      }
+    },
+    {
+      "id": "minesweeper",
+      "title": "Mine Field",
+      "category": "Strategy",
+      "players": "1 Player",
+      "description": "Uncover safe squares using adjacent mine counts and flag hidden hazards.",
+      "controls": "Left-click to reveal · Right-click or Flag Mode to mark mines",
+      "thumbnail": "/src/assets/images/game_cover_minesweeper_1795955367482.jpg",
+      "files": {
+        "html": "/games/minesweeper/index.html",
+        "css": "/games/minesweeper/style.css",
+        "js": "/games/minesweeper/game.js"
+      },
+      "iframe": {
+        "src": "/games/minesweeper/index.html",
+        "title": "Mine Field HTML5 Game",
+        "aspectRatio": "4:3",
+        "sandbox": "allow-scripts allow-same-origin",
+        "allow": "fullscreen",
+        "html": "<iframe src=\"/games/minesweeper/index.html\" title=\"Mine Field HTML5 Game\" loading=\"lazy\" sandbox=\"allow-scripts allow-same-origin\" allow=\"fullscreen\"></iframe>"
+      }
+    }
+  ]
+}

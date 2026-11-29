@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pair Atlas</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hud">
+        <div class="hud-left">
+          <span class="game-name">Pair Atlas</span>
+          <div class="size-tabs" role="group" aria-label="Grid size">
+            <button type="button" class="tab-btn active" data-pairs="8">4×4</button>
+            <button type="button" class="tab-btn" data-pairs="10">5×4</button>
+            <button type="button" class="tab-btn" data-pairs="12">6×4</button>
+          </div>
+        </div>
+        <div class="hud-right">
+          <div class="stat">
+            <span class="stat-label">Moves</span>
+            <strong id="moves" class="stat-value">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Time</span>
+            <strong id="timer" class="stat-value">0:00</strong>
+          </div>
+          <button id="restart-btn" class="icon-btn" type="button">Reset</button>
+        </div>
+      </header>
+
+      <section class="board-area">
+        <div id="grid" class="grid" aria-label="Memory card grid"></div>
+
+        <div id="win-modal" class="overlay hidden">
+          <div class="overlay-card">
+            <h2>Board Cleared</h2>
+            <p>All pairs matched in <strong id="final-moves">0</strong> moves and <strong id="final-time">0:00</strong>.</p>
+            <button id="play-again-btn" class="primary-btn" type="button">Play Again</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./game.js"></script>
+  </body>
+</html>

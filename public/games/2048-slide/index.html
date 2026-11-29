@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tile 2048</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hud">
+        <div class="hud-left">
+          <span class="game-name">Tile 2048</span>
+        </div>
+        <div class="hud-right">
+          <div class="stat">
+            <span class="stat-label">Score</span>
+            <strong id="score" class="stat-value">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Best</span>
+            <strong id="best" class="stat-value">0</strong>
+          </div>
+          <button id="undo-btn" class="icon-btn" type="button">Undo</button>
+          <button id="new-btn" class="icon-btn" type="button">New Game</button>
+        </div>
+      </header>
+
+      <section class="board-wrap">
+        <div id="board" class="board" aria-label="2048 puzzle grid"></div>
+
+        <div id="overlay" class="overlay hidden">
+          <div class="overlay-card">
+            <h2 id="overlay-title">Game Over</h2>
+            <p id="overlay-desc">No more valid merges remain.</p>
+            <div class="overlay-actions">
+              <button id="continue-btn" class="secondary-btn hidden" type="button">Keep Playing</button>
+              <button id="retry-btn" class="primary-btn" type="button">Play Again</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="controls-bar">
+        <span class="hint">Use Arrow keys, WASD, or swipe</span>
+        <div class="dpad">
+          <button type="button" class="dir-btn" data-dir="left">Left</button>
+          <button type="button" class="dir-btn" data-dir="up">Up</button>
+          <button type="button" class="dir-btn" data-dir="down">Down</button>
+          <button type="button" class="dir-btn" data-dir="right">Right</button>
+        </div>
+      </footer>
+    </main>
+    <script src="./game.js"></script>
+  </body>
+</html>
