@@ -75,23 +75,30 @@ export function GameStage({ game, reloadNonce, onBackHome, onReload }) {
 
         <div ref={stageContainerRef} className="bg-black p-3 sm:p-5">
           <div className={`w-full ${aspectClass} bg-black rounded-lg overflow-hidden`}>
-            <iframe
-              key={`${game.id}-${reloadNonce}-${game.iframe.src}`}
-              id={game.iframe.id || 'gameFrame'}
-              name={game.iframe.name}
-              className={`${game.iframe.className || 'game-iframe'} w-full border-0 block bg-black opacity-100 ${
-                iframeHeight ? 'h-[600px]' : 'h-full'
-              }`}
-              src={game.iframe.src}
-              title={game.iframe.title || game.title}
-              width={game.iframe.width || '100%'}
-              height={iframeHeight || undefined}
-              scrolling={game.iframe.scrolling}
-              allowFullScreen={game.iframe.allowFullScreen !== false}
-              allow={game.iframe.allow || 'autoplay; fullscreen'}
-              {...(game.iframe.referrerPolicy ? { referrerPolicy: game.iframe.referrerPolicy } : {})}
-              {...(game.iframe.sandbox ? { sandbox: game.iframe.sandbox } : {})}
-            />
+            {game.iframe.src ? (
+              <iframe
+                key={`${game.id}-${reloadNonce}-${game.iframe.src}`}
+                id={game.iframe.id || 'gameFrame'}
+                name={game.iframe.name}
+                className={`${game.iframe.className || 'game-iframe'} w-full border-0 block bg-black opacity-100 ${
+                  iframeHeight ? 'h-[600px]' : 'h-full'
+                }`}
+                src={game.iframe.src}
+                title={game.iframe.title || game.title}
+                width={game.iframe.width || '100%'}
+                height={iframeHeight || undefined}
+                scrolling={game.iframe.scrolling}
+                allowFullScreen={game.iframe.allowFullScreen !== false}
+                allow={game.iframe.allow || 'autoplay; fullscreen'}
+                {...(game.iframe.referrerPolicy ? { referrerPolicy: game.iframe.referrerPolicy } : {})}
+                {...(game.iframe.sandbox ? { sandbox: game.iframe.sandbox } : {})}
+              />
+            ) : (
+              <div className="w-full h-full min-h-[360px] flex items-center justify-center p-6 text-center text-slate-300 text-sm">
+                No iframe <code className="mx-1 font-mono text-white">src</code> URL is set for {game.title} in{' '}
+                <code className="mx-1 font-mono text-white">public/games/games.json</code>.
+              </div>
+            )}
           </div>
         </div>
       </div>
