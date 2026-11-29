@@ -14,7 +14,7 @@ export default defineConfig(() => {
       react(),
       tailwindcss(),
       {
-        name: 'copy-unbundled-src-assets',
+        name: 'copy-unbundled-src-assets-and-docs',
         apply: 'build',
         closeBundle(error) {
           if (error) {
@@ -25,6 +25,14 @@ export default defineConfig(() => {
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, { recursive: true, force: true });
+          }
+
+          // Mirror compiled bundle to /docs so GitHub Pages works out of the box
+          // even when Deploy from a branch (/docs or /(root)) is selected.
+          const docsDir = path.resolve(__dirname, 'docs');
+          if (fs.existsSync(distDir)) {
+            fs.rmSync(docsDir, { recursive: true, force: true });
+            fs.cpSync(distDir, docsDir, { recursive: true, force: true });
           }
         },
       },

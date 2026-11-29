@@ -23,7 +23,20 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      window.addEventListener('DOMContentLoaded', function () {
+        setTimeout(function () {
+          if (!window.__PLAYBOX_MOUNTED__ && !location.pathname.includes('/docs/')) {
+            fetch('./docs/index.html', { method: 'HEAD' })
+              .then(function (r) {
+                if (r.ok) location.replace('./docs/');
+              })
+              .catch(function () {});
+          }
+        }, 350);
+      });
+    </script>
+    <script type="module" src="./src/main.jsx"></script>
   </body>
 </html>
 
