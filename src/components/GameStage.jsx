@@ -4,8 +4,11 @@ import { ArrowLeft, Maximize2, RotateCw } from 'lucide-react';
 export function GameStage({ game, reloadNonce, onBackHome, onReload }) {
   const stageContainerRef = useRef(null);
 
-  const aspectClass =
-    game.iframe.aspectRatio === '16:9'
+  const iframeHeight = game.iframe.height ? Number(game.iframe.height) : null;
+
+  const aspectClass = iframeHeight
+    ? 'w-full'
+    : game.iframe.aspectRatio === '16:9'
       ? 'aspect-video'
       : game.iframe.aspectRatio === '1:1'
         ? 'aspect-square max-w-xl mx-auto'
@@ -70,15 +73,24 @@ export function GameStage({ game, reloadNonce, onBackHome, onReload }) {
           )}
         </div>
 
-        <div ref={stageContainerRef} className="bg-slate-950 p-3 sm:p-5">
-          <div className={`w-full ${aspectClass} bg-slate-900 rounded-lg overflow-hidden border border-slate-800`}>
+        <div ref={stageContainerRef} className="bg-black p-3 sm:p-5">
+          <div className={`w-full ${aspectClass} bg-black rounded-lg overflow-hidden`}>
             <iframe
               key={`${game.id}-${reloadNonce}-${game.iframe.src}`}
+              id={game.iframe.id || 'gameFrame'}
+              name={game.iframe.name}
+              className={`${game.iframe.className || 'game-iframe'} w-full border-0 block bg-black opacity-100 ${
+                iframeHeight ? 'h-[600px]' : 'h-full'
+              }`}
               src={game.iframe.src}
               title={game.iframe.title || game.title}
-              sandbox={game.iframe.sandbox || 'allow-scripts allow-same-origin'}
-              allow={game.iframe.allow || 'fullscreen'}
-              className="w-full h-full border-0 block"
+              width={game.iframe.width || '100%'}
+              height={iframeHeight || undefined}
+              scrolling={game.iframe.scrolling}
+              allowFullScreen={game.iframe.allowFullScreen !== false}
+              allow={game.iframe.allow || 'autoplay; fullscreen'}
+              {...(game.iframe.referrerPolicy ? { referrerPolicy: game.iframe.referrerPolicy } : {})}
+              {...(game.iframe.sandbox ? { sandbox: game.iframe.sandbox } : {})}
             />
           </div>
         </div>

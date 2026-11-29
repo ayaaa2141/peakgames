@@ -77,6 +77,10 @@ export default function App() {
     ? registry.games.filter((g) => g.id !== activeGame.id)
     : [];
 
+  const navCategories = Array.from(
+    new Set(registry.games.map((g) => g.category).filter(Boolean))
+  ).slice(0, 4);
+
   return (
     <div className="min-h-screen flex flex-col bg-[#F6F7F9] text-slate-900">
       <header className="bg-white border-b border-slate-200 sticky top-0 z-30">
@@ -99,33 +103,18 @@ export default function App() {
             >
               Home
             </button>
-            <button
-              type="button"
-              onClick={() => handleGoHome('Arcade')}
-              className={`hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                !activeGame && selectedCategory === 'Arcade' ? 'text-slate-900 font-semibold' : ''
-              }`}
-            >
-              Arcade
-            </button>
-            <button
-              type="button"
-              onClick={() => handleGoHome('Puzzle')}
-              className={`hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                !activeGame && selectedCategory === 'Puzzle' ? 'text-slate-900 font-semibold' : ''
-              }`}
-            >
-              Puzzle
-            </button>
-            <button
-              type="button"
-              onClick={() => handleGoHome('Strategy')}
-              className={`hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                !activeGame && selectedCategory === 'Strategy' ? 'text-slate-900 font-semibold' : ''
-              }`}
-            >
-              Strategy
-            </button>
+            {navCategories.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => handleGoHome(cat)}
+                className={`hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                  !activeGame && selectedCategory === cat ? 'text-slate-900 font-semibold' : ''
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
           </nav>
 
           <button
@@ -134,7 +123,7 @@ export default function App() {
             disabled={registry.games.length === 0}
             className="px-4 py-2 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 disabled:opacity-50 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
-            Surprise Me
+            Play Game
           </button>
         </div>
       </header>
