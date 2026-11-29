@@ -3,6 +3,14 @@ import { GameCatalog } from './components/GameCatalog.jsx';
 import { GameCover } from './components/GameCoverFallback.jsx';
 import { GameStage } from './components/GameStage.jsx';
 
+function toRelativePath(value) {
+  if (!value || typeof value !== 'string') return value;
+  if (value.startsWith('/') && !value.startsWith('//')) {
+    return `.${value}`;
+  }
+  return value;
+}
+
 export default function App() {
   const [registry, setRegistry] = useState({ version: 1, games: [] });
   const [loading, setLoading] = useState(true);
@@ -15,10 +23,17 @@ export default function App() {
   const loadGames = useCallback(async () => {
     try {
       setLoadError(null);
-      const res = await fetch('/games/games.json', { cache: 'no-store' });
+      const res = await fetch('./games/games.json', { cache: 'no-store' });
       if (!res.ok) throw new Error(`Failed to fetch games.json (${res.status})`);
       const data = await res.json();
-      const games = Array.isArray(data.games) ? data.games : [];
+      const rawGames = Array.isArray(data.games) ? data.games : [];
+      const games = rawGames.map((g) => ({
+        ...g,
+        thumbnail: toRelativePath(g.thumbnail),
+        iframe: g.iframe
+          ? { ...g.iframe, src: toRelativePath(g.iframe.src) }
+          : g.iframe,
+      }));
       setRegistry({ version: data.version || 1, games });
     } catch (err) {
       setLoadError(err instanceof Error ? err.message : 'Unable to load games');
