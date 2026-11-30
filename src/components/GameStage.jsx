@@ -1,16 +1,19 @@
 import { useRef } from 'react';
-import { ArrowLeft, Maximize2, RotateCw } from 'lucide-react';
+import { ArrowLeft, ExternalLink, Maximize2, RotateCw } from 'lucide-react';
+import { GameCover } from './GameCoverFallback.jsx';
 
 export function GameStage({ game, reloadNonce, onBackHome, onReload }) {
   const stageContainerRef = useRef(null);
 
-  const iframeHeight = game.iframe.height ? Number(game.iframe.height) : null;
+  const isExternalLink = Boolean(game.externalUrl);
+  const iframeConfig = game.iframe || {};
+  const iframeHeight = iframeConfig.height ? Number(iframeConfig.height) : null;
 
   const aspectClass = iframeHeight
     ? 'w-full'
-    : game.iframe.aspectRatio === '16:9'
+    : iframeConfig.aspectRatio === '16:9'
       ? 'aspect-video'
-      : game.iframe.aspectRatio === '1:1'
+      : iframeConfig.aspectRatio === '1:1'
         ? 'aspect-square max-w-xl mx-auto'
         : 'aspect-[4/3] max-w-4xl mx-auto';
 
@@ -36,24 +39,26 @@ export function GameStage({ game, reloadNonce, onBackHome, onReload }) {
           Back to Home
         </button>
 
-        <div className="flex items-center gap-2 shrink-0">
-          <button
-            type="button"
-            onClick={onReload}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium text-neutral-700 bg-white border border-neutral-200 hover:bg-neutral-50 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            <RotateCw className="w-3.5 h-3.5" />
-            Restart
-          </button>
-          <button
-            type="button"
-            onClick={handleFullscreen}
-            className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-white bg-neutral-900 hover:bg-neutral-700 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            <Maximize2 className="w-3.5 h-3.5" />
-            Fullscreen
-          </button>
-        </div>
+        {!isExternalLink && (
+          <div className="flex items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={onReload}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium text-neutral-700 bg-white border border-neutral-200 hover:bg-neutral-50 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <RotateCw className="w-3.5 h-3.5" />
+              Restart
+            </button>
+            <button
+              type="button"
+              onClick={handleFullscreen}
+              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-white bg-neutral-900 hover:bg-neutral-700 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <Maximize2 className="w-3.5 h-3.5" />
+              Fullscreen
+            </button>
+          </div>
+        )}
       </div>
 
       <div className="bg-white border border-neutral-200 rounded-xl overflow-hidden">
@@ -73,34 +78,63 @@ export function GameStage({ game, reloadNonce, onBackHome, onReload }) {
           )}
         </div>
 
-        <div ref={stageContainerRef} className="bg-neutral-950 p-3 sm:p-5">
-          <div className={`w-full ${aspectClass} bg-black rounded-lg overflow-hidden`}>
-            {game.iframe.src ? (
-              <iframe
-                key={`${game.id}-${reloadNonce}-${game.iframe.src}`}
-                id={game.iframe.id || 'gameFrame'}
-                name={game.iframe.name}
-                className={`${game.iframe.className || 'game-iframe'} w-full border-0 block bg-black opacity-100 ${
-                  iframeHeight ? 'h-[600px]' : 'h-full'
-                }`}
-                src={game.iframe.src}
-                title={game.iframe.title || game.title}
-                width={game.iframe.width || '100%'}
-                height={iframeHeight || undefined}
-                scrolling={game.iframe.scrolling}
-                allowFullScreen={game.iframe.allowFullScreen !== false}
-                allow={game.iframe.allow || 'autoplay; fullscreen'}
-                {...(game.iframe.referrerPolicy ? { referrerPolicy: game.iframe.referrerPolicy } : {})}
-                {...(game.iframe.sandbox ? { sandbox: game.iframe.sandbox } : {})}
-              />
-            ) : (
-              <div className="w-full h-full min-h-[360px] flex items-center justify-center p-6 text-center text-neutral-300 text-sm">
-                No iframe <code className="mx-1 font-mono text-white">src</code> URL is set for {game.title} in{' '}
-                <code className="mx-1 font-mono text-white">public/games/games.json</code>.
+        {isExternalLink ? (
+          <div className="bg-neutral-50 p-6 sm:p-10">
+            <div className="max-w-xl mx-auto bg-white border border-neutral-200 rounded-xl overflow-hidden">
+              <div className="aspect-video w-full bg-neutral-100 overflow-hidden border-b border-neutral-200">
+                <GameCover title={game.title} category={game.category} thumbnail={game.thumbnail} />
               </div>
-            )}
+              <div className="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <h2 className="font-display text-lg font-bold text-neutral-900">
+                    Launch {game.title}
+                  </h2>
+                  <p className="text-xs text-neutral-500 mt-1 font-mono truncate max-w-xs">
+                    {game.externalUrl}
+                  </p>
+                </div>
+                <a
+                  href={game.externalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-neutral-900 hover:bg-neutral-700 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                >
+                  Open Game Site
+                  <ExternalLink className="w-4 h-4" />
+                </a>
+              </div>
+            </div>
           </div>
-        </div>
+        ) : (
+          <div ref={stageContainerRef} className="bg-neutral-950 p-3 sm:p-5">
+            <div className={`w-full ${aspectClass} bg-black rounded-lg overflow-hidden`}>
+              {iframeConfig.src ? (
+                <iframe
+                  key={`${game.id}-${reloadNonce}-${iframeConfig.src}`}
+                  id={iframeConfig.id || 'gameFrame'}
+                  name={iframeConfig.name}
+                  className={`${iframeConfig.className || 'game-iframe'} w-full border-0 block bg-black opacity-100 ${
+                    iframeHeight ? 'h-[600px]' : 'h-full'
+                  }`}
+                  src={iframeConfig.src}
+                  title={iframeConfig.title || game.title}
+                  width={iframeConfig.width || '100%'}
+                  height={iframeHeight || undefined}
+                  scrolling={iframeConfig.scrolling}
+                  allowFullScreen={iframeConfig.allowFullScreen !== false}
+                  allow={iframeConfig.allow || 'autoplay; fullscreen'}
+                  {...(iframeConfig.referrerPolicy ? { referrerPolicy: iframeConfig.referrerPolicy } : {})}
+                  {...(iframeConfig.sandbox ? { sandbox: iframeConfig.sandbox } : {})}
+                />
+              ) : (
+                <div className="w-full h-full min-h-[360px] flex items-center justify-center p-6 text-center text-neutral-300 text-sm">
+                  No iframe <code className="mx-1 font-mono text-white">src</code> URL is set for {game.title} in{' '}
+                  <code className="mx-1 font-mono text-white">public/games/games.json</code>.
+                </div>
+              )}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

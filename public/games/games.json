@@ -118,6 +118,111 @@
         "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
         "html": "<iframe id=\"superflightFrame\" src=\"https://wasm.rip/files/superflight/index.html\" title=\"Superflight\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
       }
+    },
+    {
+      "id": "there-is-no-game",
+      "title": "There Is No Game: Wrong Dimension",
+      "category": "Adventure",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1035120/header.jpg",
+      "description": "A comedic point-and-click puzzle adventure through broken dimensions.",
+      "controls": "Mouse",
+      "iframe": {
+        "id": "tingWdFrame",
+        "src": "https://wasm.rip/files/ting-wd/index.html",
+        "title": "There Is No Game: Wrong Dimension",
+        "aspectRatio": "16:9",
+        "allowFullScreen": true,
+        "allow": "autoplay; fullscreen; gamepad; clipboard-write",
+        "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
+        "html": "<iframe id=\"tingWdFrame\" src=\"https://wasm.rip/files/ting-wd/index.html\" title=\"There Is No Game: Wrong Dimension\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
+      }
+    },
+    {
+      "id": "helltaker",
+      "title": "Helltaker",
+      "category": "Puzzle",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1289310/header.jpg",
+      "description": "Solve snappy grid-based sokoban puzzles in a stylish underworld adventure.",
+      "controls": "WASD or Arrow keys",
+      "iframe": {
+        "id": "helltakerFrame",
+        "src": "https://wasm.rip/files/Helltaker/helltaker.html",
+        "title": "Helltaker",
+        "aspectRatio": "16:9",
+        "allowFullScreen": true,
+        "allow": "autoplay; fullscreen; gamepad; clipboard-write",
+        "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
+        "html": "<iframe id=\"helltakerFrame\" src=\"https://wasm.rip/files/Helltaker/helltaker.html\" title=\"Helltaker\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
+      }
+    },
+    {
+      "id": "inscryption",
+      "title": "Inscryption",
+      "category": "Strategy",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg",
+      "description": "Atmospheric roguelike deckbuilder blending card battles and escape-room puzzles.",
+      "controls": "Mouse and keyboard",
+      "iframe": {
+        "id": "inscryptionFrame",
+        "src": "https://wasm.rip/files/inscryption/index.html",
+        "title": "Inscryption",
+        "aspectRatio": "16:9",
+        "allowFullScreen": true,
+        "allow": "autoplay; fullscreen; gamepad; clipboard-write",
+        "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
+        "html": "<iframe id=\"inscryptionFrame\" src=\"https://wasm.rip/files/inscryption/index.html\" title=\"Inscryption\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
+      }
+    },
+    {
+      "id": "plague-inc-evolved",
+      "title": "Plague Inc: Evolved",
+      "category": "Strategy",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246620/header.jpg",
+      "description": "Evolve and adapt a global pathogen against humanity in real-time strategy.",
+      "controls": "Mouse",
+      "iframe": {
+        "id": "plagueIncFrame",
+        "src": "https://wasm.rip/files/plauge/index.html",
+        "title": "Plague Inc: Evolved",
+        "aspectRatio": "16:9",
+        "allowFullScreen": true,
+        "allow": "autoplay; fullscreen; gamepad; clipboard-write",
+        "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
+        "html": "<iframe id=\"plagueIncFrame\" src=\"https://wasm.rip/files/plauge/index.html\" title=\"Plague Inc: Evolved\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
+      }
+    },
+    {
+      "id": "mouthwashing",
+      "title": "Mouthwashing",
+      "category": "Horror",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2475490/header.jpg",
+      "description": "First-person psychological horror aboard a stranded deep-space freighter.",
+      "controls": "Mouse and keyboard",
+      "iframe": {
+        "id": "mouthwashingFrame",
+        "src": "https://wasm.rip/files/mouthwashing/index.html",
+        "title": "Mouthwashing",
+        "aspectRatio": "16:9",
+        "allowFullScreen": true,
+        "allow": "autoplay; fullscreen; gamepad; clipboard-write",
+        "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
+        "html": "<iframe id=\"mouthwashingFrame\" src=\"https://wasm.rip/files/mouthwashing/index.html\" title=\"Mouthwashing\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
+      }
+    },
+    {
+      "id": "gta-5",
+      "title": "Grand Theft Auto V",
+      "category": "Action",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg",
+      "description": "Explore Los Santos in Story Mode or Sandbox directly on v2.fiveplay.lol.",
+      "controls": "Mouse and keyboard",
+      "externalUrl": "https://v2.fiveplay.lol/"
     }
   ]
 }
