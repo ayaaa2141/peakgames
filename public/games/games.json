@@ -6,6 +6,7 @@
       "title": "Bad Parenting",
       "category": "Horror",
       "players": "1 Player",
+      "thumbnail": "https://img.itch.zone/aW1hZ2UvMjg5NjU2NS8xNzMyNzk0Ni5wbmc=/original/3%2FHEMe.png",
       "description": "Atmospheric narrative horror experience playable directly in your browser.",
       "controls": "Mouse and keyboard",
       "iframe": {
@@ -28,6 +29,7 @@
       "title": "Meccha Chameleon",
       "category": "Arcade",
       "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg",
       "description": "Fast-paced arcade challenge running directly inside the browser frame.",
       "controls": "Mouse and keyboard",
       "iframe": {
@@ -42,51 +44,11 @@
       }
     },
     {
-      "id": "bus-simulator-evo",
-      "title": "Bus Simulator Evo",
-      "category": "Simulation",
-      "players": "1 Player",
-      "description": "Drive passenger routes and navigate city streets in Bus Simulator Evo.",
-      "controls": "WASD or Arrow keys to drive",
-      "iframe": {
-        "id": "iframehtml5",
-        "className": "iframe-default",
-        "src": "https://yandex.com/games/app/bus-simulator-evo-513832?utm_source=distrib&is-united-page=1&skip-guard=1&header=no&utm_medium=goodmediasoftware&clid=13924144&flags=%7B%22adv_sticky_banner_disabled%22%3Atrue%7D",
-        "title": "Bus Simulator Evo",
-        "width": "100%",
-        "aspectRatio": "16:9",
-        "scrolling": "no",
-        "frameBorder": "0",
-        "allowFullScreen": true,
-        "html": "<iframe id=\"iframehtml5\" width=\"100%\" height=\"100%\" frameborder=\"0\" border=\"0\" scrolling=\"no\" class=\"iframe-default\" allowfullscreen=\"true\" src=\"https://yandex.com/games/app/bus-simulator-evo-513832?utm_source=distrib&amp;is-united-page=1&amp;skip-guard=1&amp;header=no&amp;utm_medium=goodmediasoftware&amp;clid=13924144&amp;flags=%7B%22adv_sticky_banner_disabled%22%3Atrue%7D\"></iframe>"
-      }
-    },
-    {
-      "id": "granny",
-      "title": "Granny",
-      "category": "Horror",
-      "players": "1 Player",
-      "description": "Explore the house quietly, solve puzzles, and escape within five days.",
-      "controls": "WASD and mouse to move and interact",
-      "iframe": {
-        "id": "iframehtml5",
-        "name": "gameFrame",
-        "className": "Clsn52HE2ZzhoBMbiAF6",
-        "src": "/granny.embed",
-        "title": "Granny",
-        "aspectRatio": "16:9",
-        "scrolling": "no",
-        "allowFullScreen": true,
-        "allow": "autoplay; fullscreen; camera; focus-without-user-activation *; monetization; gamepad; keyboard-map *; xr-spatial-tracking; clipboard-write; web-share; accelerometer; magnetometer; gyroscope; microphone *",
-        "sandbox": "allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-scripts allow-same-origin allow-downloads",
-        "html": "<iframe id=\"iframehtml5\" allowfullscreen=\"\" allow=\"autoplay; fullscreen; camera; focus-without-user-activation *; monetization; gamepad; keyboard-map *; xr-spatial-tracking; clipboard-write; web-share; accelerometer; magnetometer; gyroscope; microphone *\" name=\"gameFrame\" scrolling=\"no\" sandbox=\"allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-scripts allow-same-origin allow-downloads\" src=\"/granny.embed\" title=\"Granny\" class=\"Clsn52HE2ZzhoBMbiAF6\"></iframe>"
-      }
-    },
-    {
       "id": "8-ball-pool-online-billiards",
       "title": "8 Ball Pool Online Billiards",
       "category": "Sports",
       "players": "Multiplayer",
+      "thumbnail": "https://foony.com/img/games/8-ball-pool-online-billiards/og_image.webp",
       "description": "Line up bank shots and compete in classic 8-ball billiards matches.",
       "controls": "Mouse or touch to aim and shoot",
       "iframe": {
@@ -98,6 +60,63 @@
         "allow": "keyboard-map; accelerometer; gyroscope; autoplay; payment; fullscreen; microphone; focus-without-user-activation; clipboard-read; clipboard-write 'self' https://foony.com/games/8-ball-pool-online-billiards?platform=crazygames&czyExpClientOptable4=disabled&czyExpClientAdsDummyAA50=disabled&czyExpClientLiveIntent=enabled&czyExpClientAmazonBidRoute_2=prebid&czyExpClientBidBasedPriceFloor_CZY_21335=highest&czyExpClientAdsHolidayMode_CZY_21360=enabled&czyExpClientAdmiral_2=enabled&czyExpClientAdXFloor_1_CZY_20844=1&czyExpClientAutoRefreshIngameBanners=enabled&czyExpClientVerticalVideoSize_CZY_22165=disabled&czyExpClientMoreInGameBannerSizes_CZY_17692=disabled&czyExpClientBannerMinTimeInView_CZY_22047=disabled&czyExpClientGoogleH5IosSafari_CZY_22096=disabled&czyExpDisableInterstitialsFirst12h_CZY_18471=disabled&czyExpClientArtworkAbTesting_CZY_20701=enabled&czyExpModelApiTraffic_CZY_21907=enabled&czyExpClientDomainProbe_CZY_21425=disabled&czyExpClientInAppPurchaseAlternativeBillingAndroidValidToken=disabled&czyExpClientFrameGateAndroid=disabled&czyExpClientConfirmLeaveGame=enabled&czyExpClientImpressionDiscounting_CZY_20723=enabled&czyExpClientLbRankProgress_CZY_21923=enabled&czyExpClientInAppPurchaseWithGoogleBillingViaLegacyInterception=enabled&czyExpIncreasedLeaderboardProminance=enabled&czyExpClientModelGamePage=knn_v3&czyExpClientInAppPurchaseAlternativeBillingAndroid=enabled&czyExpClientInAppPurchaseAlternativeBillingIOSUS=enabled",
         "sandbox": "allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-presentation allow-scripts allow-same-origin allow-downloads allow-popups-to-escape-sandbox",
         "html": "<iframe id=\"game-iframe\" src=\"https://foony.com/games/8-ball-pool-online-billiards?platform=crazygames&amp;czyExpClientOptable4=disabled&amp;czyExpClientAdsDummyAA50=disabled&amp;czyExpClientLiveIntent=enabled&amp;czyExpClientAmazonBidRoute_2=prebid&amp;czyExpClientBidBasedPriceFloor_CZY_21335=highest&amp;czyExpClientAdsHolidayMode_CZY_21360=enabled&amp;czyExpClientAdmiral_2=enabled&amp;czyExpClientAdXFloor_1_CZY_20844=1&amp;czyExpClientAutoRefreshIngameBanners=enabled&amp;czyExpClientVerticalVideoSize_CZY_22165=disabled&amp;czyExpClientMoreInGameBannerSizes_CZY_17692=disabled&amp;czyExpClientBannerMinTimeInView_CZY_22047=disabled&amp;czyExpClientGoogleH5IosSafari_CZY_22096=disabled&amp;czyExpDisableInterstitialsFirst12h_CZY_18471=disabled&amp;czyExpClientArtworkAbTesting_CZY_20701=enabled&amp;czyExpModelApiTraffic_CZY_21907=enabled&amp;czyExpClientDomainProbe_CZY_21425=disabled&amp;czyExpClientInAppPurchaseAlternativeBillingAndroidValidToken=disabled&amp;czyExpClientFrameGateAndroid=disabled&amp;czyExpClientConfirmLeaveGame=enabled&amp;czyExpClientImpressionDiscounting_CZY_20723=enabled&amp;czyExpClientLbRankProgress_CZY_21923=enabled&amp;czyExpClientInAppPurchaseWithGoogleBillingViaLegacyInterception=enabled&amp;czyExpIncreasedLeaderboardProminance=enabled&amp;czyExpClientModelGamePage=knn_v3&amp;czyExpClientInAppPurchaseAlternativeBillingAndroid=enabled&amp;czyExpClientInAppPurchaseAlternativeBillingIOSUS=enabled\" allow=\"keyboard-map; accelerometer; gyroscope; autoplay; payment; fullscreen; microphone; focus-without-user-activation; clipboard-read; clipboard-write 'self' https://foony.com/games/8-ball-pool-online-billiards?platform=crazygames&amp;czyExpClientOptable4=disabled&amp;czyExpClientAdsDummyAA50=disabled&amp;czyExpClientLiveIntent=enabled&amp;czyExpClientAmazonBidRoute_2=prebid&amp;czyExpClientBidBasedPriceFloor_CZY_21335=highest&amp;czyExpClientAdsHolidayMode_CZY_21360=enabled&amp;czyExpClientAdmiral_2=enabled&amp;czyExpClientAdXFloor_1_CZY_20844=1&amp;czyExpClientAutoRefreshIngameBanners=enabled&amp;czyExpClientVerticalVideoSize_CZY_22165=disabled&amp;czyExpClientMoreInGameBannerSizes_CZY_17692=disabled&amp;czyExpClientBannerMinTimeInView_CZY_22047=disabled&amp;czyExpClientGoogleH5IosSafari_CZY_22096=disabled&amp;czyExpDisableInterstitialsFirst12h_CZY_18471=disabled&amp;czyExpClientArtworkAbTesting_CZY_20701=enabled&amp;czyExpModelApiTraffic_CZY_21907=enabled&amp;czyExpClientDomainProbe_CZY_21425=disabled&amp;czyExpClientInAppPurchaseAlternativeBillingAndroidValidToken=disabled&amp;czyExpClientFrameGateAndroid=disabled&amp;czyExpClientConfirmLeaveGame=enabled&amp;czyExpClientImpressionDiscounting_CZY_20723=enabled&amp;czyExpClientLbRankProgress_CZY_21923=enabled&amp;czyExpClientInAppPurchaseWithGoogleBillingViaLegacyInterception=enabled&amp;czyExpIncreasedLeaderboardProminance=enabled&amp;czyExpClientModelGamePage=knn_v3&amp;czyExpClientInAppPurchaseAlternativeBillingAndroid=enabled&amp;czyExpClientInAppPurchaseAlternativeBillingIOSUS=enabled\" webkitallowfullscreen=\"true\" mozallowfullscreen=\"true\" msallowfullscreen=\"true\" allowfullscreen=\"true\" data-testid=\"inner-iframe\" sandbox=\"allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-presentation allow-scripts allow-same-origin allow-downloads allow-popups-to-escape-sandbox\" style=\"border: 0px; outline: 0px; background-color: var(--neutral-0); width: 10px; height: 10px; min-width: 100%; min-height: 100%;\"></iframe>"
+      }
+    },
+    {
+      "id": "papers-please",
+      "title": "Papers, Please",
+      "category": "Puzzle",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239030/header.jpg",
+      "description": "Inspect passports, spot discrepancies, and manage the Arstotzka border checkpoint.",
+      "controls": "Mouse",
+      "iframe": {
+        "id": "papersPleaseFrame",
+        "src": "https://wasm.rip/files/papersplease/index.html",
+        "title": "Papers, Please",
+        "aspectRatio": "16:9",
+        "allowFullScreen": true,
+        "allow": "autoplay; fullscreen; gamepad; clipboard-write",
+        "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
+        "html": "<iframe id=\"papersPleaseFrame\" src=\"https://wasm.rip/files/papersplease/index.html\" title=\"Papers, Please\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
+      }
+    },
+    {
+      "id": "bloons-td-6",
+      "title": "Bloons TD 6",
+      "category": "Strategy",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg",
+      "description": "Build monkey towers, unlock upgrades, and pop incoming waves of bloons.",
+      "controls": "Mouse and keyboard",
+      "iframe": {
+        "id": "btd6Frame",
+        "src": "https://wasm.rip/files/btd6/index.html",
+        "title": "Bloons TD 6",
+        "aspectRatio": "16:9",
+        "allowFullScreen": true,
+        "allow": "autoplay; fullscreen; gamepad; clipboard-write",
+        "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
+        "html": "<iframe id=\"btd6Frame\" src=\"https://wasm.rip/files/btd6/index.html\" title=\"Bloons TD 6\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
+      }
+    },
+    {
+      "id": "superflight",
+      "title": "Superflight",
+      "category": "Action",
+      "players": "1 Player",
+      "thumbnail": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/704310/header.jpg",
+      "description": "Soar through procedural canyon worlds in a fast-paced wingsuit flight game.",
+      "controls": "WASD or Arrow keys",
+      "iframe": {
+        "id": "superflightFrame",
+        "src": "https://wasm.rip/files/superflight/index.html",
+        "title": "Superflight",
+        "aspectRatio": "16:9",
+        "allowFullScreen": true,
+        "allow": "autoplay; fullscreen; gamepad; clipboard-write",
+        "sandbox": "allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation",
+        "html": "<iframe id=\"superflightFrame\" src=\"https://wasm.rip/files/superflight/index.html\" title=\"Superflight\" allowfullscreen sandbox=\"allow-scripts allow-popups allow-forms allow-same-origin allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation\"></iframe>"
       }
     }
   ]
